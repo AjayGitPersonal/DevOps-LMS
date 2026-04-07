@@ -1,3 +1,6 @@
 node_modules
 .env
 .git
+*.md
+backups/
+npm-debug.log*
